@@ -3,7 +3,7 @@
  * every photo uncropped. To add a photo: put it in /public/images/work and add an item here.
  * `service` (optional) = slug from data/services.js, used for the "View service" link.
  */
-export const workTags = ["Foundation", "Sariya & Columns", "Site Work"];
+export const workTags = ["Buildings", "Foundation", "Sariya & Columns", "Site Work"];
 
 export const workItems = [
   {
@@ -74,6 +74,26 @@ export const workItems = [
     title: "Row of Columns",
     tag: "Sariya & Columns",
     caption: "Column steel in a straight line along the plinth.",
+    service: "multistorey",
+  },
+  {
+    id: "building-front",
+    src: "/images/work/building-front.jpg",
+    width: 461,
+    height: 1022,
+    title: "Building With Steel Railings",
+    tag: "Buildings",
+    caption: "Red steel railings and a front gate on a building still being finished.",
+    service: "multistorey",
+  },
+  {
+    id: "building-corner",
+    src: "/images/work/building-corner.jpg",
+    width: 461,
+    height: 1022,
+    title: "Corner View of the Building",
+    tag: "Buildings",
+    caption: "The same building from the corner, with railings on every floor.",
     service: "multistorey",
   },
 ];

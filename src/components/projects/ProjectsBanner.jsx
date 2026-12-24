@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Camera, ChevronRight, GalleryHorizontalEnd, Home, Layers } from "lucide-react";
+import { ArrowRight, Camera, ChevronRight, GalleryHorizontalEnd, Home, Layers, Play } from "lucide-react";
 import Container from "@/components/ui/Container";
 import { whatsappLink } from "@/lib/whatsapp";
 
@@ -60,7 +60,13 @@ export default function ProjectsBanner() {
             href="#gallery"
             className="inline-flex items-center gap-2.5 rounded-xl bg-brand px-6 py-3.5 text-base font-bold text-ink shadow-[0_12px_28px_-8px_rgba(190,133,40,0.85)] transition-all hover:-translate-y-0.5 hover:bg-brand-dark"
           >
-            <GalleryHorizontalEnd className="size-5" aria-hidden /> View Gallery <ArrowRight className="size-4" aria-hidden />
+            <GalleryHorizontalEnd className="size-5" aria-hidden /> View Photos <ArrowRight className="size-4" aria-hidden />
+          </a>
+          <a
+            href="#videos"
+            className="inline-flex items-center gap-2.5 rounded-xl bg-white px-6 py-3.5 text-base font-bold text-ink transition-all hover:-translate-y-0.5 hover:bg-white/90"
+          >
+            <Play className="size-5" aria-hidden /> Watch Videos
           </a>
           <a
             href={whatsappLink("Hi, I saw your work and I need something similar.")}

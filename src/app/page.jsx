@@ -8,6 +8,7 @@ import Services from "@/components/sections/Services";
 import BrandStrip from "@/components/sections/BrandStrip";
 import BuyingGuide from "@/components/sections/BuyingGuide";
 import Projects from "@/components/sections/Projects";
+import SiteVideos from "@/components/sections/SiteVideos";
 import ShopVideos from "@/components/sections/ShopVideos";
 import About from "@/components/sections/About";
 import CtaBanner from "@/components/sections/CtaBanner";
@@ -33,6 +34,7 @@ export default function HomePage() {
         <Services />
         <BuyingGuide />
         <Projects />
+        <SiteVideos />
         <ShopVideos />
         <About />
         <CtaBanner />

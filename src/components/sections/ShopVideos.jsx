@@ -28,8 +28,7 @@ export default function ShopVideos() {
             />
           </Reveal>
         </div>
-        {/* Phones: side by side until one is played, then full width so it is easy to watch */}
-        <div className="grid grid-cols-2 gap-3 max-sm:has-[video[controls]]:grid-cols-1 max-sm:has-[video[controls]]:gap-6 sm:gap-6">
+        <div className="grid grid-cols-2 gap-3 sm:gap-6">
           {shopVideos.map((video, i) => (
             <Reveal key={video.src} from="zoom" delay={i * 120}>
               <VideoCard {...video} />

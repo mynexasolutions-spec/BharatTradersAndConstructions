@@ -137,12 +137,12 @@ export default function WorkGallery() {
   );
 
   return (
-    <section id="gallery" className="scroll-mt-20 lg:scroll-mt-24 bg-linear-to-b from-surface to-white pb-16 pt-16">
+    <section id="gallery" className="scroll-mt-20 lg:scroll-mt-24 bg-linear-to-b from-surface to-white pb-16 pt-10">
       <Container>
         <SectionHeading
           eyebrow="Photo Gallery"
           title="See Our Work Up Close"
-          description="Foundations, columns and site work. Tap a photo to see it bigger."
+          description="Buildings, foundations, columns and site work. Tap a photo to see it bigger."
         />
 
       </Container>
